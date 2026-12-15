@@ -42,7 +42,7 @@ I am an MBA student at the Indian Institute of Management Bangalore (2025–2027
       <p><strong>National Winner</strong><br>Salesforce Futureforce Case Challenge 2025</p>
     </td>
     <td width="410" valign="top">
-      <img alt="ISPMA product management community" src="https://isqi.org/media/e0/ab/e2/1702567282/ispma.png" width="125">
+      <img alt="ISPMA product management community" src="https://pbs.twimg.com/profile_images/1555152548541128705/hjQ0xeo7.jpg" width="54">
       <p><strong>National Runner-up</strong><br>ISPMA Product Management Case Challenge 2026</p>
     </td>
   </tr>

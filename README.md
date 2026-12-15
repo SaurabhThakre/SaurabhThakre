@@ -20,18 +20,18 @@ I am an MBA student at the Indian Institute of Management Bangalore (2025–2027
 
 <table>
   <tr>
-    <td width="76" valign="top">
-      <img alt="Amul (GCMMF)" src="./assets/profile/amul-square.png" width="64" height="64">
+    <td width="84" valign="top">
+      <img alt="Amul (GCMMF)" src="./assets/profile/amul-square.png" width="56" height="56">
     </td>
-    <td width="334" valign="top">
-      <h3>Product Management Intern</h3>
+    <td width="326" valign="top">
+      <p><strong>Product Management Intern</strong></p>
       <p>Wrote a product requirements document and built a proof of concept for branch warehouse replenishment, combining demand forecasting, dispatch quantity rules and truck-load planning.</p>
     </td>
-    <td width="76" valign="top">
-      <img alt="LTIMindtree" src="./assets/profile/ltimindtree-square.png" width="64" height="64">
+    <td width="84" valign="top">
+      <img alt="LTIMindtree" src="./assets/profile/ltimindtree-square.png" width="56" height="56">
     </td>
-    <td width="334" valign="top">
-      <h3>Specialist - System Management</h3>
+    <td width="326" valign="top">
+      <p><strong>Specialist - System Management</strong></p>
       <p>Worked on enterprise data governance and catalog platforms, with a focus on automation and data workflows.</p>
       <p><strong>Client</strong>&nbsp; <img alt="Johnson &amp; Johnson" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/The_new_logo_of_Johnson_%26_Johnson.png" width="150"></p>
     </td>
@@ -42,16 +42,16 @@ I am an MBA student at the Indian Institute of Management Bangalore (2025–2027
 
 <table>
   <tr>
-    <td width="76" valign="top">
-      <img alt="Salesforce" src="./assets/profile/salesforce-square.png" width="64" height="64">
+    <td width="84" valign="top">
+      <img alt="Salesforce" src="./assets/profile/salesforce-square.png" width="56" height="56">
     </td>
-    <td width="334" valign="top">
+    <td width="326" valign="top">
       <p><strong>National Winner</strong><br>Salesforce Futureforce Case Challenge 2025</p>
     </td>
-    <td width="76" valign="top">
-      <img alt="ISPMA product management community" src="./assets/profile/ispma-square.png" width="64" height="64">
+    <td width="84" valign="top">
+      <img alt="ISPMA product management community" src="./assets/profile/ispma-square.png" width="56" height="56">
     </td>
-    <td width="334" valign="top">
+    <td width="326" valign="top">
       <p><strong>National Runner-up</strong><br>ISPMA Product Management Case Challenge 2026</p>
     </td>
   </tr>

@@ -7,7 +7,7 @@
 <p align="center"><strong>MBA, IIM Bangalore ’27 · Product Management · AI &amp; Enterprise Data Products</strong></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/saurabhthakre165/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/saurabhthakre165/"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/120px-LinkedIn_icon.svg.png" alt="" width="16" height="16"> LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://saurabhthakre.github.io/">Portfolio</a>
 </p>
@@ -28,7 +28,8 @@ I am an MBA student at the Indian Institute of Management Bangalore (2025–2027
     <td width="410" valign="top">
       <img alt="LTIMindtree" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/LTIMindtree_Logo.svg/330px-LTIMindtree_Logo.svg.png" width="165">
       <h3>Specialist - System Management</h3>
-      <p>Worked on enterprise data governance and catalog platforms for Johnson &amp; Johnson, with a focus on automation and data workflows.</p>
+      <p>Worked on enterprise data governance and catalog platforms, with a focus on automation and data workflows.</p>
+      <p><strong>Client</strong>&nbsp; <img alt="Johnson &amp; Johnson" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/The_new_logo_of_Johnson_%26_Johnson.png" width="150"></p>
     </td>
   </tr>
 </table>
@@ -38,7 +39,7 @@ I am an MBA student at the Indian Institute of Management Bangalore (2025–2027
 <table>
   <tr>
     <td width="410" valign="top">
-      <img alt="Salesforce" src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Salesforce.com_logo.svg" width="60">
+      <img alt="Salesforce" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Salesforce.com_logo.svg/330px-Salesforce.com_logo.svg.png" width="60">
       <p><strong>National Winner</strong><br>Salesforce Futureforce Case Challenge 2025</p>
     </td>
     <td width="410" valign="top">

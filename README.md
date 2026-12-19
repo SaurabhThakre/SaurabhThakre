@@ -10,11 +10,19 @@
   <a href="https://www.linkedin.com/in/saurabhthakre165/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xNC41NDU1IDBIMS40NTQ1NUMwLjY1MDkwOSAwIDAgMC42NTA5MDkgMCAxLjQ1NDU1VjE0LjU0NTVDMCAxNS4zNDkxIDAuNjUwOTA5IDE2IDEuNDU0NTUgMTZIMTQuNTQ1NUMxNS4zNDkxIDE2IDE2IDE1LjM0OTEgMTYgMTQuNTQ1NVYxLjQ1NDU1QzE2IDAuNjUwOTA5IDE1LjM0OTEgMCAxNC41NDU1IDBaTTUuMDU3NDYgMTMuMDkwOUgyLjkxMlY2LjE4NzY0SDUuMDU3NDZWMTMuMDkwOVpNMy45NjI5MSA1LjIwMDczQzMuMjcxMjcgNS4yMDA3MyAyLjcxMiA0LjY0IDIuNzEyIDMuOTQ5ODJDMi43MTIgMy4yNTk2NCAzLjI3MiAyLjY5OTY0IDMuOTYyOTEgMi42OTk2NEM0LjY1MjM2IDIuNjk5NjQgNS4yMTMwOSAzLjI2MDM2IDUuMjEzMDkgMy45NDk4MkM1LjIxMzA5IDQuNjQgNC42NTIzNiA1LjIwMDczIDMuOTYyOTEgNS4yMDA3M1pNMTMuMDkzOCAxMy4wOTA5SDEwLjk0OThWOS43MzM4MkMxMC45NDk4IDguOTMzMDkgMTAuOTM1MyA3LjkwMzI3IDkuODM0OTEgNy45MDMyN0M4LjcxODU1IDcuOTAzMjcgOC41NDY5MSA4Ljc3NTI3IDguNTQ2OTEgOS42NzU2NFYxMy4wOTA5SDYuNDAyOTFWNi4xODc2NEg4LjQ2MTA5VjcuMTMwOTFIOC40OTAxOEM4Ljc3NjczIDYuNTg4MzYgOS40NzYzNiA2LjAxNiAxMC41MiA2LjAxNkMxMi42OTI0IDYuMDE2IDEzLjA5MzggNy40NDU4MiAxMy4wOTM4IDkuMzA0NzNWMTMuMDkwOVYxMy4wOTA5WiIvPjwvc3ZnPg%3D%3D"></a>
   &nbsp;
   <a href="https://saurabhthakre.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-155F58?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
+  &nbsp;
+  <a href="https://www.producthunt.com/@saurabhthakre"><img alt="Product Hunt" src="https://img.shields.io/badge/Product_Hunt-DA552F?style=for-the-badge&amp;logo=producthunt&amp;logoColor=white"></a>
 </p>
 
 ## About Me
 
 I am an MBA student at the Indian Institute of Management Bangalore (2025–2027), with experience in enterprise data governance, AI-powered product solutions and product development. I am interested in product management for AI, enterprise software and data platforms.
+
+## Products I Have Built
+
+**Planzo** — I created an AI-assisted group travel planning app that keeps individual budgets private and brings friends together around a shared itinerary. Launched on Product Hunt on December 18, 2026.
+
+[Try Planzo](https://person-siren-40913121.figma.site/) · [Product Hunt launch](https://www.producthunt.com/products/planzo-2) · [Product case study](https://saurabhthakre.github.io/planzo.html) · [GitHub repository](https://github.com/SaurabhThakre/Planzo)
 
 ## Professional Experience
 
